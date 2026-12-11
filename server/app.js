@@ -26,5 +26,5 @@ app.use(router);
 app.use(errorHandler);
 
 app.listen(port, () => {
-  console.log(`app is running on ${port}`);
+  console.log(`LMS Backend is running on port ${port}`);
 });
